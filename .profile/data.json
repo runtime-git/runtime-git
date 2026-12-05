@@ -1,6 +1,6 @@
 {
- "key": "1aebca46",
- "stars": 0,
+ "key": "bc12cc1a",
+ "stars": 1,
  "contributions": 7,
  "repos": 2,
  "followers": 0,
@@ -134,21 +134,21 @@
  "pins": [],
  "all": [
   {
+   "name": "borya",
+   "url": "https://github.com/runtime-git/borya",
+   "text": "borya боря minecraft mod fabric mcfriend",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
    "name": "runtime-git",
    "url": "https://github.com/runtime-git/runtime-git",
    "text": "My GitHub profile",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "borya",
-   "url": "https://github.com/runtime-git/borya",
-   "text": "borya боря minecraft mod fabric mcfriend",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
    "topics": []
   }
  ]
